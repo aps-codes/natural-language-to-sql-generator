@@ -63,7 +63,7 @@ Question: {question}
 """
     response = client.chat.completions.create(
         messages=[{"role": "user", "content": prompt}],
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
     )
     query = response.choices[0].message.content
     # strip any accidental markdown fences
@@ -74,7 +74,7 @@ Question: {question}
 # ── run sql and return (dataframe, error_message) ────────────────────────────
 def run_sql_query(query):
     try:
-        connection = sqlite3.connect("school.db")
+        connection = sqlite3.connect("file:school.db?mode=ro", uri=True),
         cursor = connection.cursor()
         cursor.execute(query)
         rows = cursor.fetchall()
