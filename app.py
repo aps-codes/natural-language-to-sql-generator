@@ -74,7 +74,7 @@ Question: {question}
 # ── run sql and return (dataframe, error_message) ────────────────────────────
 def run_sql_query(query):
     try:
-        connection = sqlite3.connect("file:school.db?mode=ro", uri=True),
+        connection = sqlite3.connect("file:school.db?mode=ro", uri=True)
         cursor = connection.cursor()
         cursor.execute(query)
         rows = cursor.fetchall()
