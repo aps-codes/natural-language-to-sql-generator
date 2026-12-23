@@ -34,7 +34,7 @@ Type a question → AI generates the SQL → results displayed from the database
 
 | Layer    | Technology                         |
 |----------|------------------------------------|
-| LLM      | Groq API (llama-3.3-70b-versatile) |
+| LLM      | Groq API (openai/gpt-oss-120b)     |
 | Database | SQLite                             |
 | Frontend | Streamlit                          |
 | Language | Python 3.10+                       |
